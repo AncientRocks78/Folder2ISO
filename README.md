@@ -35,13 +35,13 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 
 # $\color{#008aff}{\textsf{\textbf{GRAPHICAL USER INTERFACE}}}$
 
-<img width="743" height="617" alt="Folder2ISO" src="https://github.com/user-attachments/assets/d7631875-4bd5-436d-b4e7-70e1088bfa3b" />
+$$<img width="743" height="617" alt="Folder2ISO" src="https://github.com/user-attachments/assets/d7631875-4bd5-436d-b4e7-70e1088bfa3b" />$$
 
 
 $$============================================================$$
 
 
-<img width="741" height="616" alt="Project Finished" src="https://github.com/user-attachments/assets/4c5ce56f-34b7-4ba4-9c80-c11afcb50d52" />
+$$<img width="741" height="616" alt="Project Finished" src="https://github.com/user-attachments/assets/4c5ce56f-34b7-4ba4-9c80-c11afcb50d52" />$$
 
 
 # $\color{#008aff}{\textsf{\textbf{CREDITS}}}$
