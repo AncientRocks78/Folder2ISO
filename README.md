@@ -42,7 +42,11 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 ### $\color{#fe0066}{\text{Input, Output, Name}}$
 
 
-# $$==================================$$
+
+
+
+# $$===============================$$
+
 
 
 
@@ -51,6 +55,9 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 
 
 ### $\color{#fe0066}{\text{Successfull JOB Finish}}$
+
+
+
 
 
 
