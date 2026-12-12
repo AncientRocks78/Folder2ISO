@@ -45,7 +45,7 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 
 
 
-# $$===============================$$
+# $$==============================$$
 
 
 
