@@ -1,5 +1,5 @@
 # Folder2ISO
 
-<img src="https://xewl.cloud/github/folder2iso.png" width="442" height="371">
+<img width="743" height="617" alt="Folder2ISO" src="https://github.com/user-attachments/assets/d7631875-4bd5-436d-b4e7-70e1088bfa3b" />
 
-Folder2ISO is a user-friendly WinForms .NET 7.0 Application that enables you to convert any selected folder into an ISO image file.
+Folder2ISO is a user friendly WinForms Application, that enables you to convert any selected folder into an ISO image file.
