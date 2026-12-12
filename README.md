@@ -16,14 +16,14 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 ## $\color{blue}{\text{USAGE}}$
 
 
-# $\color{redbf}{\text{1 Setting the Input and the Output}}$
+ $\color{redbf}{\text{1 Setting the Input and the Output}}$
 
 - Just run the program
 - select the input folder you want to convert it as ISO from the first selection TAB
 - Select your output file and destination from the second selection TAB
 
 
-# $\color{redbf}{\text{2 Finishing the JOB}}$
+ $\color{redbf}{\text{2 Finishing the JOB}}$
 
 - Choose the VOLUME Name from the third windows TAB 
 - Click create, and the program will start the process immediately
@@ -37,7 +37,7 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 
 <img width="743" height="617" alt="Folder2ISO" src="https://github.com/user-attachments/assets/d7631875-4bd5-436d-b4e7-70e1088bfa3b" />
 
-                                ============================================================
+$$============================================================$$
 
 <img width="741" height="616" alt="Project Finished" src="https://github.com/user-attachments/assets/4c5ce56f-34b7-4ba4-9c80-c11afcb50d52" />
 
