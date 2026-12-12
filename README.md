@@ -3,23 +3,34 @@
 Folder2ISO is a user friendly Windows application, that let you convert any selected folder into an ISO image file.
 The program is freware, simple of use, with an easy GUI. In just three steps and it's already done.
 
+
+
+
 # $\color{blue}{\text{SETUP}}$
 
 Before you begin to use the software, you have to install the Microsoft NET.7.0 Desktop Runtime, in order to run the program.
 
 
+
+
 # $\color{blue}{\text{USAGE}}$
 
-$$\color{redbf}{\text{1 Setting the Input and the Output}}$$
+
+$\color{redbf}{\text{1 Setting the Input and the Output}}$
+
 - Just run the program
 - select the input folder you want to convert it as ISO from the first selection TAB
 - Select your output file and destination from the second selection TAB
 
-$$\color{redbf}{\text{2 Finishing the JOB}}$$
+
+$\color{redbf}{\text{2 Finishing the JOB}}$
+
 - Choose the VOLUME Name from the third windows TAB 
 - Click create, and the program will start the process immediately
 - A progress bar will advance while the process is running
 - Once finished, a window will popup with "ISO writing process finished successfully"
+
+
 
 
 # $\color{blue}{\text{GRAPHICAL USER INTERFACE}}$
