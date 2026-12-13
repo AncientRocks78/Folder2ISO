@@ -16,14 +16,14 @@ Before you begin to use the software, you have to install the Microsoft NET.7.0 
 # $\color{#008aff}{\textsf{\textbf{USAGE}}}$
 
 
-## $\color{#fe0066}{\text{1 Setting the Input and the Output}}$
+**## $\color{#fe0066}{\text{1 Setting the Input and the Output}}$**
 
 - Just run the program
 - select the input folder you want to convert it as ISO from the first selection TAB
 - Select your output file and destination from the second selection TAB
 
 
-## $\color{#fe0066}{\text{2 Finishing the JOB}}$
+**## $\color{#fe0066}{\text{2 Finishing the JOB}}$**
 
 - Choose the VOLUME Name from the third windows TAB 
 - Click create, and the program will start the process immediately
